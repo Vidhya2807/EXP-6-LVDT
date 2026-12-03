@@ -61,7 +61,7 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### B. Negative displacement of core
 
-![image]()
+![image](https://github.com/Vidhya2807/EXP-6-LVDT/blob/main/Screenshot%202026-12-03%20204626.png)
 **Figure 3:** Virtual Lab – negative displacement of core
 
 ## OBSERVATION TABLE
